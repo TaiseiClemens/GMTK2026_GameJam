@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class PlatformerPlayerController : MonoBehaviour
 {
@@ -9,6 +10,11 @@ public class PlatformerPlayerController : MonoBehaviour
     [SerializeField] private float inputBufferTime = 0.2f;
     [SerializeField] private float coyoteTime = 0.2f;
     [SerializeField] private float wallJumpLockout = 0.15f;
+    [SerializeField] private float gravity; 
+    [SerializeField] private int itemsCollected = 0;
+    [SerializeField] private float totalTime = 60f;
+    [SerializeField] private TextMeshProUGUI itemsCollectedText;
+    [SerializeField] private TextMeshProUGUI timerText;
     public InputActionAsset InputActions;
 
     private Vector2 moveInput;
@@ -19,6 +25,7 @@ public class PlatformerPlayerController : MonoBehaviour
     private float wallCoyoteCounter = 0f;
     private int wallCoyoteSide = 0;   // +1 = wall on right, -1 = wall on left
     private float wallJumpLockoutCounter = 0f;
+    private float timer = 0f;
 
     private Rigidbody2D rb;
     private BoxCollider2D boxCollider;
@@ -44,6 +51,7 @@ public class PlatformerPlayerController : MonoBehaviour
 
     void Start()
     {
+        timer = totalTime;
         rb = GetComponent<Rigidbody2D>();
         boxCollider = GetComponent<BoxCollider2D>();
     }
@@ -56,7 +64,13 @@ public class PlatformerPlayerController : MonoBehaviour
         bool rightWall = OnRightWall();
         bool leftWall = OnLeftWall();
 
+        // --- UI ---
+
+        timerText.text = "Time Left: " + Mathf.Max(0, Mathf.RoundToInt(timer)) + "s";
+        itemsCollectedText.text = "Items Collected: " + itemsCollected;
+
         // --- Timers ---
+
         if (inputBuffer > 0f) inputBuffer -= Time.deltaTime;
         if (wallJumpLockoutCounter > 0f) wallJumpLockoutCounter -= Time.deltaTime;
 
@@ -128,8 +142,15 @@ public class PlatformerPlayerController : MonoBehaviour
         // --- Gravity ---
         if (!grounded)
         {
-            rb.linearVelocity += new Vector2(0f, Physics2D.gravity.y * Time.deltaTime);
+            rb.linearVelocity += new Vector2(0f, gravity * Time.deltaTime);
         }
+
+        // --- Wall Resolution ---
+        if (leftWall && rb.linearVelocity.x < 0)
+            rb.linearVelocityX = 0;
+
+        if (rightWall && rb.linearVelocity.x > 0)
+            rb.linearVelocityX = 0;
     }
 
     private void Jump()
@@ -170,5 +191,15 @@ public class PlatformerPlayerController : MonoBehaviour
             groundLayer
         );
         return hit.collider != null;
+    }
+
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.GetComponent<CollectableItem>() != null)
+        {
+            itemsCollected += 1;
+            Destroy(collision.gameObject);
+        }
     }
 }
