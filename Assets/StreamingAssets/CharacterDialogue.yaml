@@ -1,0 +1,381 @@
+{
+  "Interactions": {
+    "Barkeep": [
+      {
+        "DialogueName": "Barkeep Entry",
+        "DialogueID": 0,
+        "Text": "On the house? Lass we don't do 'on the house' here, least not right now. Fill your cup or get to the back of the line, it's a lot of people who need a good drink today. I tell you, the people are getting bolder too; throwing my pay across the counter like it's an insult, slamming their empty mugs on the table so loud you don't even hear the saps slump to the floor. It's a sad state of affairs I tell you. The people are drinking and there's nothing to drink to.",
+        "Replies": [
+          {
+            "Text": "Sounds like it’s been rough around here.",
+            "NextDialogue": "Sounds Rough"
+          },
+          {
+            "Text": "One ale then, tap if you could.",
+            "NextDialogue": "One ale then, tap if you could"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "Sounds Rough",
+        "DialogueID": 1,
+        "Text": "Hmph, rough is putting it lightly. The town's nightlife been in a nosedive since the Count increased levies on the townsfolk. Then he increased them again. I take it you don’t drink much? It’s not that you look young, I can tell by the way you stand. Non-drinkers are shaped differently, like their limbs are arranged to protect something other than their heart.",
+        "Replies": [
+          {
+            "Text": "You have friends in this town?",
+            "NextDialogue": "You have friends in this town?:"
+          },
+          {
+            "Text": "Another drink perhaps?",
+            "NextDialogue": "Another drink perhaps?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "One ale then, tap if you could",
+        "DialogueID": 2,
+        "Text": "Tap’s all we got left lass, but let me ready that for you. It’s been a cold day and it’ll be a cold night. You’ll need something to warm you up. Reminds me though, the baker’s been working late, boiling sugar and kneading dough into the wee hours, all without a coat. That’s a strong woman there that knows to keep a smile full one has to fill the stomach first. We need more like her now than ever.",
+        "Replies": [
+          {
+            "Text": "You have friends in this town?",
+            "NextDialogue": "You have friends in this town?"
+          },
+          {
+            "Text": "Another drink perhaps?",
+            "NextDialogue": "Another drink perhaps?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "You have friends in this town?",
+        "DialogueID": 3,
+        "Text": "Do I have friends? I’d like to think so. I have regulars at the least. They keep me company and I them. Though truthfully, me and the people around here, we’re more like family than whatever else. I guess you could say ‘on the house’ does happen here sometimes, just not nearly as much as I’d like it.",
+        "Replies": [],
+        "NextDialogue": "Enough about me"
+      },
+      {
+        "DialogueName": "Another drink perhaps?",
+        "DialogueID": 4,
+        "Text": "Ha, I didn’t expect such a tolerance out of you but I have to decline. I'm enjoying this conversation far more than I’d expected and I’d hate for it to melt away into our mugs. You strike me as a good fellow, one who’d join a tired lady for a chat in a miserable old bar anyway. Indulge me a little longer.",
+        "Replies": [],
+        "NextDialogue": "Enough about me"
+      },
+      {
+        "DialogueName": "Enough about me",
+        "DialogueID": 5,
+        "Text": "Ah, but enough about me. You can see I get to talking once the liquor hits my stomach. What about you? After this drink where are you off to? *The barkeep awaits your answer with a glint in her hardened eyes*",
+        "Replies": [
+          {
+            "Text": "I’ve drunk a bit much. I think I’ll find a nice tree to sit under and spin off to sleep",
+            "NextDialogue": "I’ve drunk a bit much. I think I’ll find a nice tree to sit under and spin off to sleep"
+          },
+          {
+            "Text": "Off to find more friends I suppose. If not for me, could I take an ale to whoever I might find on the road?",
+            "NextDialogue": "Off to find more friends I suppose. If not for me, could I take an ale to whoever I might find on the road?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "I’ve drunk a bit much. I think I’ll find a nice tree to sit under and spin off to sleep",
+        "DialogueID": 6,
+        "Text": "Fair enough. You’ve done enough talking in here, I suppose you’ve gone and ran yourself out of words for now. A rest should do you good, just if you want to break bread or chat over liquor again, here is as good a place as any. And take care not to trip on the way out won’t you?",
+        "Replies": [],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "Off to find more friends I suppose. If not for me, could I take an ale to whoever I might find on the road?",
+        "DialogueID": 7,
+        "Text": "Don’t try to pay me. Reckon I could scrape this one from the records, eh? What’s gotten into you though? First you come in here talking my ear off and now you’re on to do the same to whatever poor sap crosses your path first? Ha, for their own sake I hope they listen. You’re a nice talker you are, and a good time. People’ll realize that, sooner or later. *Swayed the Barkeep*",
+        "Replies": [],
+        "NextDialogue": null
+      },
+    ],
+    "Baker": [
+      {
+        "DialogueName": "Baker Entry",
+        "DialogueID": 8,
+        "Text": "Oh sweetie, I didn’t see you there. This plate’s hot, watch your hands. I don’t have much time, but I can chat while I work. The Count’s requested 50 loaves by nightfall. 50 loaves! By the heavens I’ll make it through this, but only if I keep working. Only if I keep working.",
+        "Replies": [
+          {
+            "Text": "That’s quite a bit of bread, what’s it all for?",
+            "NextDialogue": "That’s quite a bit of bread, what’s it all for?"
+          },
+          {
+            "Text": "Are there other bakers or is it just you?",
+            "NextDialogue": "Are there other bakers or is it just you?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "That’s quite a bit of bread, what’s it all for?",
+        "DialogueID": 9,
+        "Text": "Soldiers have to eat too. The count wishes to capture a neighboring village early next week and for that he needs soldiers who have been fed. I certainly don’t agree with all this, but a good meal’s important, soldier or not. Nobody can get by without some type of nutrition, can they?",
+        "Replies": [
+          {
+            "Text": "Any way I can help?",
+            "NextDialogue": "Any way I can help?"
+          },
+          {
+            "Text": "Those pies on the windowsill smell heavenly.",
+            "NextDialogue": "Those pies on the windowsill smell heavenly."
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "Are there other bakers or is it just you?",
+        "DialogueID": 10,
+        "Text": "I used to have so many hands in the kitchen; fetching flour and oil, running the finished loaves out to hungry customers. The pitter patter of their feet across the floor made this place alive. I’d like to feed people again, but currently, the situation is so muddled that it’s become more and more difficult to do so. Maybe one day this bakery can be as much a home as it used to be.",
+        "Replies": [
+          {
+            "Text": "Any way I can help?",
+            "NextDialogue": "Any way I can help?"
+          },
+          {
+            "Text": "Those pies on the windowsill smell heavenly.",
+            "NextDialogue": "Those pies on the windowsill smell heavenly."
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "Any way I can help?",
+        "DialogueID": 11,
+        "Text": "No dear, but thank you. As hard of work as it is, I’ve been baking a long, long time and I certainly know my way around a loaf of bread. Young’ns like you should be outside, soaking in the sun. Though I appreciate the offer. Help IS scarce at times like these.",
+        "Replies": [],
+        "NextDialogue": "Out of salt"
+      },
+      {
+        "DialogueName": "Those pies on the windowsill smell heavenly.",
+        "DialogueID": 12,
+        "Text": "Aww well thank you dear, I just whipped those up this morning. They’re apple and rhubarb, my Alfie’s favorite. With his father gone I’ve been trying my best to treat him. Nothing’s a better pick-me-up than a good slice of apple pie. You’re welcome to a slice or two though if you’d like. I’d serve you myself but as you can see my hands are full at the moment.",
+        "Replies": [],
+        "NextDialogue": "Out of salt"
+      },
+      {
+        "DialogueName": "Out of salt",
+        "DialogueID": 13,
+        "Text": "",
+        "Replies": [
+          {
+            "Text": "I’ll run to the store for you, the peddler hasn’t closed shop yet.",
+            "NextDialogue": "I’ll run to the store for you, the peddler hasn’t closed shop yet."
+          },
+          {
+            "Text": "That’s awful, perhaps the count will allow you another day to bake?",
+            "NextDialogue": "That’s awful, perhaps the count will allow you another day to bake?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "I’ll run to the store for you, the peddler hasn’t closed shop yet.",
+        "DialogueID": 14,
+        "Text": "Are you sure love? I’d normally never ask. You would be a godsend for me, truly. I’ve yet to cover this batch’s dough in oil and set it to rise. By the time you get back with the salt, I should be ready to fix the next batch with it! 50 loaves is seeming a little more workable. *Swayed the Baker*",
+        "Replies": [],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "That’s awful, perhaps the count will allow you another day to bake?",
+        "DialogueID": 15,
+        "Text": "I’m afraid not. Maybe if he was a different man with different temperaments, but this one is steadfast. The cobbler was tasked with providing shoes for all the soldiers as well and when he couldn’t come up with enough by his deadline, the count had him conscripted instead. It seems things have to happen his way or not at all. Sigh, tasteless bread it is then.",
+        "Replies": [],
+        "NextDialogue": null
+      },
+    ],
+    "Priest": [
+      {
+        "DialogueName": "Priest Entry",
+        "DialogueID": 16,
+        "Text": "You there, in that shadow behind the pew. Come close to me child, what troubles you? I see it in your eyes, that burden. This is a place of worship you and I stand in. Let your worries wash off you in the presence of the lord.",
+        "Replies": [
+          {
+            "Text": "I’m not troubled.",
+            "NextDialogue": "I’m not troubled."
+          },
+          {
+            "Text": "I’m sorry Father, but I’m not a believer.",
+            "NextDialogue": "I’m sorry Father, but I’m not a believer."
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "I’m not troubled.",
+        "DialogueID": 17,
+        "Text": "Sure you aren’t. It’s easy to say so, for troubles rest on the back and shoulders, not in front of the eyes. Maybe I should ask, ‘are you heavy?’, is something holding you down? Is something urging you forward? One does not need to know of troubles to feel them weighing.",
+        "Replies": [
+          {
+            "Text": "I guess I’ve been wondering what’s wrong with this town.",
+            "NextDialogue": "I guess I’ve been wondering what’s wrong with this town."
+          },
+          {
+            "Text": "Can I repent? As a non-believer.",
+            "NextDialogue": "Can I confess? As a non-believer."
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "I’m sorry Father, but I’m not a believer.",
+        "DialogueID": 18,
+        "Text": "Do or don’t believe, the lord has made plans for all of us. He is Him that points the directions of our grazing, our shepherd. It’s said on the seventh day He rests and it is good, but only on the seventh day. I cannot say all that I mean with words, so feel it with my prayer. If you won’t observe his glory, then grow full with determination and be led by the heart.",
+        "Replies": [
+          {
+            "Text": "I guess I’ve been wondering what’s wrong with this town.",
+            "NextDialogue": "I guess I’ve been wondering what’s wrong with this town."
+          },
+          {
+            "Text": "Can I confess? As a non-believer.",
+            "NextDialogue": "Can I confess? As a non-believer."
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "I guess I’ve been wondering what’s wrong with this town.",
+        "DialogueID": 19,
+        "Text": "Ahh but it is not the town that’s wrong, nor the people living in it. Poison the head of a sheep and the body rots. So it is the same in our village, but there is still time. The poison spreads vein by vein, but it has yet to reach the heart. I ramble, and you must grow tired of me, but I hope you will hear this and know what I speak of.",
+        "Replies": [],
+        "NextDialogue": "Prayer"
+      },
+      {
+        "DialogueName": "Can I confess? As a non-believer.",
+        "DialogueID": 20,
+        "Text": "Aye, you may confess and that is good, but it shall not be for me to hear. A better clergyman than I would hear your misdeeds and pass it to the lord, but I believe that conversation is between you and Him. Not only am I unfit to listen, I am unfit to pardon. The final forgiveness is only within the word of God.",
+        "Replies": [],
+        "NextDialogue": "Prayer"
+      },
+      {
+        "DialogueName": "Prayer",
+        "DialogueID": 21,
+        "Text": "It seems the people have finally gathered here for their service. I apologize, but I must be with them. Join us in prayer, if you’d like. *The priest observes you from the corner of his eye as he tidies his books*",
+        "Replies": [
+          {
+            "Text": "As nice as it sounds I must be going.",
+            "NextDialogue": "As nice as it sounds I must be going."
+          },
+          {
+            "Text": "May I sing when we reach the hymns?",
+            "NextDialogue": "May I sing when we reach the hymns?"
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "As nice as it sounds I must be going.",
+        "DialogueID": 22,
+        "Text": "A shame, but an expected one. I’ve grown accustomed to the obstinance of the non-religious, but it doesn’t get easier seeing a friendly face turn away. Just remember child, service proceeds every day without fail. The people need stability, frequency. What I can provide, I make sure to do so.",
+        "Replies": [],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "May I sing when we reach the hymns?",
+        "DialogueID": 23,
+        "Text": "Please do. A choir makes one voice, but is in turn made up of many. Enjoy the sermon as you can, and when the time comes, let your voice march unfettered from the floor to the rafters. *Swayed the Priest*",
+        "Replies": [],
+        "NextDialogue": null
+      },
+    ],
+    "Gambler": [
+      {
+        "DialogueName": "",
+        "DialogueID": 24,
+        "Text": "",
+        "Replies": [
+          {
+            "Text": "",
+            "NextDialogue": ""
+          },
+          {
+            "Text": "",
+            "NextDialogue": ""
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 25,
+        "Text": "",
+        "Replies": [
+          {
+            "Text": "",
+            "NextDialogue": ""
+          },
+          {
+            "Text": "",
+            "NextDialogue": ""
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 26,
+        "Text": "",
+        "Replies": [
+          {
+            "Text": "",
+            "NextDialogue": ""
+          },
+          {
+            "Text": "",
+            "NextDialogue": ""
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 27,
+        "Text": "",
+        "Replies": [],
+        "NextDialogue": ""
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 28,
+        "Text": "",
+        "Replies": [],
+        "NextDialogue": ""
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 29,
+        "Text": "",
+        "Replies": [
+          {
+            "Text": "",
+            "NextDialogue": ""
+          },
+          {
+            "Text": "",
+            "NextDialogue": ""
+          }
+        ],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 30,
+        "Text": "",
+        "Replies": [],
+        "NextDialogue": null
+      },
+      {
+        "DialogueName": "",
+        "DialogueID": 31,
+        "Text": "",
+        "Replies": [],
+        "NextDialogue": null
+      },
+    ]
+  }
+}
+

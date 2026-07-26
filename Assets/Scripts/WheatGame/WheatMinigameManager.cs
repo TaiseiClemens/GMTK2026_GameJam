@@ -65,7 +65,7 @@ public class WheatMinigameManager : MonoBehaviour
             Debug.Log("World Position: " + worldPosition);
             foreach (GameObject wheat in spawnedWheat)
             {
-                if (wheat != null && Vector2.Distance(worldPosition, wheat.transform.position) < 0.5f) // Adjust the distance threshold as needed
+                if (wheat != null && Vector2.Distance(worldPosition, wheat.transform.position) < 0.5f) 
                 {
                     wheatCount++;
                     Destroy(wheat);

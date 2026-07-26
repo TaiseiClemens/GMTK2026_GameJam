@@ -41,17 +41,19 @@ public class MazePlayerController : MonoBehaviour
         itemsCollectedText.text = "Items Collected: " + itemsCollected;
     }
 
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.GetComponent<CollectableItem>() != null)
         {
             itemsCollected += 1;
             Destroy(collision.gameObject);
         }
+    }
+    void OnCollisionEnter2D(Collision2D collision)
+    {
         if (collision.gameObject.name == "Wall(Clone)")
         {
             timer -= 5f;
         }
-
     }
 }
