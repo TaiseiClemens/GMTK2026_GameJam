@@ -1,7 +1,9 @@
 using System.Collections.Generic;
+using System.Collections;
 using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Networking;
 using YamlDotNet.Serialization;
 using YamlDotNet.Serialization.NamingConventions;
 using System.IO;
@@ -48,14 +50,42 @@ public class InteractionManager : MonoBehaviour
     private void OnEnable() => InputActions.FindActionMap("Player").Enable();
     private void OnDisable() => InputActions.FindActionMap("Player").Disable();
 
+    private string yamlText;
+    private bool hasDialogue = false;
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
         attackAction = InputActions.FindActionMap("Player").FindAction("Attack");
-
-        data = ParseYamlFile();
+        StartCoroutine(LoadYaml());
         
+
     }
+
+    IEnumerator LoadYaml()
+    {
+        string path = Path.Combine(Application.streamingAssetsPath, "CharacterDialogue.yaml");
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        using (UnityWebRequest req = UnityWebRequest.Get(path))
+        {
+            yield return req.SendWebRequest();
+            if (req.result != UnityWebRequest.Result.Success)
+            {
+                Debug.LogError($"Failed to load YAML: {req.error}");
+                yield break;
+            }
+            yamlText = req.downloadHandler.text;
+        }
+#else
+        yamlText = File.ReadAllText(path);
+        yield return null;
+#endif
+
+        data = ParseYamlFile(yamlText);
+    }
+
 
     void Start()
     {
@@ -76,10 +106,15 @@ public class InteractionManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (!hasDialogue)
+        {
+            SetCharacter(situationCharacter);
+            return;
+        }
         if (currentState == DialogueState.Talking)
         {
-            characterDialogueField.text = currentDialogue.Text;
+            if (currentDialogue.Text != "")
+                characterDialogueField.text = currentDialogue.Text;
             if (currentDialogue.Replies.Length != 0)
             {
                 currentState = DialogueState.WaitingForResponse;
@@ -148,10 +183,12 @@ public class InteractionManager : MonoBehaviour
 
     public void SetCharacter(CharacterTypes character)
     {
+
         situationCharacter = character;
         //characterImage.sprite = characterImages[(int)situationCharacter];
         //characterBackgroundImage.sprite = characterBackground[(int)situationCharacter];
         currentCharacterDialogue = GetCharacterDialogue(situationCharacter, data);
+        hasDialogue = true;
         currentDialogue = currentCharacterDialogue[0];
         currentState = DialogueState.Talking;
     }
@@ -198,15 +235,13 @@ public class InteractionManager : MonoBehaviour
         return null;
     }
 
-    DialogueData ParseYamlFile()
+    DialogueData ParseYamlFile(string content)
     {
-        string filePath = Path.Combine(Application.streamingAssetsPath, "CharacterDialogue.yaml");
         var deserializer = new DeserializerBuilder()
             .WithNamingConvention(PascalCaseNamingConvention.Instance)
             .Build();
 
-
-        return deserializer.Deserialize<DialogueData>(File.ReadAllText(filePath));
+        return deserializer.Deserialize<DialogueData>(content);
     }
 
     public void OnResponseOnePressed()

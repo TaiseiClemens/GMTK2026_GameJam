@@ -134,10 +134,10 @@ public class GameManager : MonoBehaviour
         if (inMainArea || scene.name == "CharacterInteraction")
         {
             FindUI();
-            notificationManager = GameObject.Find("NotificationManager").GetComponent<NotificationManager>();
         }
         if (inMainArea)
         {
+            notificationManager = GameObject.Find("NotificationManager").GetComponent<NotificationManager>();
             currentCharacter = CharacterTypes.None;
             playerState = PlayerState.Idle;
             diceManager = GameObject.Find("DiceManager").GetComponent<DiceManager>();
@@ -145,6 +145,7 @@ public class GameManager : MonoBehaviour
         }
         if (scene.name == "CharacterInteraction")
         {
+            playerState = PlayerState.Talking;
             GameObject.Find("DialogueManager").GetComponent<InteractionManager>().SetCharacter(currentCharacter);
             GameObject.Find("CharacterImage").GetComponent<CharacterImage>().SetCharacter(currentCharacter);
         }
@@ -182,6 +183,11 @@ public class GameManager : MonoBehaviour
     {
         Vector2 mousePosition = pointAction.ReadValue<Vector2>();
         Vector3 worldPosition = Camera.main.ScreenToWorldPoint(new Vector3(mousePosition.x, mousePosition.y, 0f));
+
+        if (playerState == PlayerState.Talking)
+        {
+            GameObject.Find("CharacterImage").GetComponent<CharacterImage>().SetCharacter(currentCharacter);
+        }
 
         switch (actionsLeft)
         {

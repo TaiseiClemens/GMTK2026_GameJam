@@ -22,9 +22,11 @@ public class CharacterImage : MonoBehaviour
     [SerializeField] private AudioClip urchinTheme;
     [SerializeField] private AudioClip wiseWomanTheme;
 
+    
 
     public void SetCharacter(CharacterTypes characters)
     {
+        Debug.Log("SetCharacter called");
         audioSource.loop = true;
         switch(characters)
         {
@@ -67,6 +69,7 @@ public class CharacterImage : MonoBehaviour
                 Debug.LogError("Invalid character type has been passed!");
                 break;
         }
-        audioSource.Play();
+        if (!audioSource.isPlaying)
+            audioSource.Play();
     }
 }
