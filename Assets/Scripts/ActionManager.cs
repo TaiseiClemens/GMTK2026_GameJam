@@ -76,7 +76,7 @@ public class ActionManager : MonoBehaviour
             rollAgainText.SetActive(true);
             total.SetActive(true);
         }
-        else
+        else if (diceState == DiceState.Defualt)
         {
             clickToContinueText.SetActive(false);
             rollButton.SetActive(false);
@@ -84,9 +84,14 @@ public class ActionManager : MonoBehaviour
             rollAgainText.SetActive(false);
             total.SetActive(false);
 
+            
             EnableButtons();
         }
         
+        if (gameManager.GetPlayerState() == GameManager.PlayerState.RollingDice)
+        {
+            DisableButtons();
+        }
     }
 
 

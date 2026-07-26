@@ -351,8 +351,8 @@
             "NextDialogue": "You a friend of the barkeep?"
           },
           {
-            "Text": "This town seems to mean a lot to you",
-            "NextDialogue": "This town seems to mean a lot to you"
+            "Text": "This town seems to mean a lot to you all.",
+            "NextDialogue": "This town seems to mean a lot to you all."
           }
         ],
         "NextDialogue": null,
@@ -408,7 +408,7 @@
         "Swayed": true
       },
     ], 
-    "Wise Woman": [
+    "WiseWoman": [
       {
         "DialogueName": "Wise Woman Entry",
         "DialogueID": 32,
@@ -482,8 +482,8 @@
         "Text": "Pardon me, but where’s that urchin got to. He’s usually here by now to deliver me some rations. Bread and the like, from the baker. He’s a good kid, and makes sure I never go too hungry, living on the outskirts like I do. Not that I care much, but he’s usually not this late. *The wise woman looks puzzled, but not hurried*",
         "Replies": [
           {
-            "Text": " Urchin? Is he that grimy one running to and from the shops?",
-            "NextDialogue": " Urchin? Is he that grimy one running to and from the shops?"
+            "Text": "Urchin? Is he that grimy one running to and from the shops?",
+            "NextDialogue": "Urchin? Is he that grimy one running to and from the shops?"
           },
           {
             "Text": "I met him back in town, figured since I was headed here anyway I might as well take the bread up too.",
@@ -593,13 +593,29 @@
           }
         ],
         "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Do all stories really end like that?",
+        "DialogueID": 46,
+        "Text": "The one’s worth reading anyway. Why would you read something if you knew it’d end up all messy? That just sounds like a way to get sad and never read a story again. No, I think that’s just how stories work. Even if the hero loses something important, they made it through till the finish. They did what they wanted to do and hopefully found something just as important on the way",
+        "Replies": [],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "I have a story you can tell. Spread word to the townsfolk; we’re going to take down the count.",
+        "DialogueID": 47,
+        "Text": "Now THAT’S a story miss. But the count? I’d say you have your work cut out for you. Worry not though, and consider the whole town already told. I’ll be by the bakers later, and by the bar and also with the gossip. Everybody will know by sundown, besides of course, the count himself. That’s another thing about stories I forgot to mention. It always seems like the bad guy’s fun gets spoiled in the last act! See to it then miss. *Swayed the urchin*",
+        "Replies": [],
+        "NextDialogue": null,
         "Swayed": true
       }
     ],
     "Gossip": [
       {
         "DialogueName": "Gossip Entry",
-        "DialogueID": 46,
+        "DialogueID": 48,
         "Text": "Did you hear? The count spreads a salve on his bottom every night! At least that’s what they’re saying in the barracks. Guess until Monday there’s not much to do in there besides spreading heresy. It’s a shame though, normally at this time I’d be chatting to Jessa, but she’s at the market now, pawning her mother’s necklace. Or maybe John, but he couldn’t be here, too busy hauling siege equipment to the village gate. Ah well, more time to talk to you I suppose!",
         "Replies": [
           {
@@ -616,7 +632,7 @@
       },
       {
         "DialogueName": "Shouldn’t something like that be secret?",
-        "DialogueID": 47,
+        "DialogueID": 49,
         "Text": "Of course it should! That’s why it’s so fun to go digging things like this up. The count thinks he’s so high and mighty up in his castle, but if this got out? Maybe the siege’d be a day or two delayed haha!",
 	      "Replies": [
           {
@@ -633,16 +649,16 @@
       },
       {
         "DialogueName": "Her mother’s necklace? That’s never fun.",
-        "DialogueID": 48,
+        "DialogueID": 50,
         "Text": "No, no. That it is not, and in cases such as these, I know she’d rather not sell it in the first place, but alas that’s what we’ve come to. An heirloom, and jewelry at that, it shouldn’t be gathering dust on some peddlers' shelf. She didn’t seem sad about it though, more resolute. What do you know, I guess she loves her kids more than that string of gems and metal",
         "Replies": [
           {
-            "Text": "While I’m here, tell me something about the townsfolk.",
-            "NextDialogue": "While I’m here, tell me something about the townsfolk."
+            "Text": "By the way, what do you do? For a living I mean.",
+            "NextDialogue": "By the way, what do you do? For a living I mean."
           },
           {
-            "Text": "Are you sure you shouldn’t find a place to stay?",
-            "NextDialogue": "Are you sure you shouldn’t find a place to stay?"
+            "Text": "You know anything else about the count?",
+            "NextDialogue": "You know anything else about the count?"
           }
         ],
         "NextDialogue": null,
@@ -650,7 +666,7 @@
       },
       {
         "DialogueName": "By the way, what do you do? For a living I mean.",
-        "DialogueID": 49,
+        "DialogueID": 51,
         "Text": "Well if you mean a job, I don’t have one in the natural sense. I tend the farmers cattle and horses on occasion, help the baker when I can. Sometimes I’ll run to the market for the cobbler. Whatever treats me to another conversation I suppose. I do lots of things and I do nothing. I’ve talked myself up to a social foundation with most everyone, so the rest comes easy. I’ll say I’ve cut a delightful little life out for myself, haven’t I?",
         "Replies": [],
         "NextDialogue": "Do you have gossip?",
@@ -658,7 +674,7 @@
       },
       {
         "DialogueName": "You know anything else about the count?",
-        "DialogueID": 50,
+        "DialogueID": 52,
         "Text": "Lot’s of things. I know he’s wicked, and that it runs deep enough for the malice to reach even his bones. I hear he lures in serfs with the promise of land and short hours, only to have them work day in and day out. If they get thirsty? If the sun beats down too hot on their backs? Tough luck. The only real shade is in the castle courtyard, forbidden only to him and his most esteemed advisors. Serfs are relegated to shacks outside the gate, if they get room and board at all.",
         "Replies": [],
         "NextDialogue": "Do you have gossip?",
@@ -666,7 +682,7 @@
       },
       {
         "DialogueName": "Do you have gossip?",
-        "DialogueID": 51,
+        "DialogueID": 53,
         "Text": "I was going to swing by Abram’s now. He had something to tell me about the Bouchard’s. Sounds like their kids are in that rebellious phase, leaving without saying nothing and coming back far after curfew. It makes me happy I never settled down to be honest! Did you have something to let me know before I’m off? *The gossip stares at you, hungry for whatever you might reveal*",
         "Replies": [
           {
@@ -683,7 +699,7 @@
       },
       {
         "DialogueName": "Nothing I want getting out, though let’s keep in touch.",
-        "DialogueID": 52,
+        "DialogueID": 54,
         "Text": "Aww, well maybe next time. If I learn anything worthwhile at Abram’s I’ll have to prattle about it with you later. Maybe over drinks this time?",
         "Replies": [],
         "NextDialogue": null,
@@ -691,7 +707,7 @@
       },
       {
         "DialogueName": "Did you know the Gambler rolls with her left hand if she’s going to cheat?",
-        "DialogueID": 53,
+        "DialogueID": 55,
         "Text": "I.. did not! That dirty skank! I knew something was up when I won thrice in a row and then lost the next six games.. You pay attention more than you let on, huh? I’ll have to keep my eye on you lass. Can’t have all MY secrets getting out, now can I? *Swayed the gossip*",
         "Replies": [],
         "NextDialogue": null,

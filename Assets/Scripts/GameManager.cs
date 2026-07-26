@@ -39,7 +39,6 @@ public class GameManager : MonoBehaviour
     [SerializeField] private int startDiceCount;
     [SerializeField] private int startActionCount;
 
-    [SerializeField] private List<GameObject> interactables;
 
 
     public InputActionAsset InputActions;
@@ -487,7 +486,6 @@ public class GameManager : MonoBehaviour
 
     IEnumerator FinalDaySkillCheck()
     {
-        DisableAllInteractables();
         playerState = PlayerState.RollingDice;
         diceState = DiceState.WaitingOnPlayer;
         Debug.Log("Waiting For Button Press");
@@ -512,11 +510,11 @@ public class GameManager : MonoBehaviour
         if (rollSum > 500-followers)
         {
             // Win
-            GameObject.Find("EndText").GetComponent<TextMeshProUGUI>().text = "You and your followers have sucessfully taken down the count!";
+            GameObject.Find("EndingDialogue").GetComponent<EndingDialogue>().StartEnding(true);
         }
         else
         {
-            GameObject.Find("EndText").GetComponent<TextMeshProUGUI>().text = "The count proceedes to invade the neighboring village. Citizens continue to struggle.";
+            GameObject.Find("EndingDialogue").GetComponent<EndingDialogue>().StartEnding(false);
         }
 
         yield return new WaitUntil(() => diceState == DiceState.Defualt);
@@ -541,11 +539,8 @@ public class GameManager : MonoBehaviour
         return diceState;
     }
 
-    void DisableAllInteractables()
+    public PlayerState GetPlayerState()
     {
-        foreach (GameObject interactable in interactables)
-        {
-            interactable.SetActive(false);
-        }
+        return playerState;
     }
 }
