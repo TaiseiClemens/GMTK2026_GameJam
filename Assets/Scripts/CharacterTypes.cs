@@ -4,7 +4,7 @@ public enum CharacterTypes
     Barkeep,
     Gambler,
     Gossip,
-    Preist,
+    Priest,
     Urchin,
     WiseWoman,
     None

@@ -15,6 +15,7 @@ public class Dialogue
     public string Text;
     public Response[] Replies;
     public string NextDialogue;
+    public bool Swayed;
 }
 
 public class Response

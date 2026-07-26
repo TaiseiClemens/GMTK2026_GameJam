@@ -15,7 +15,8 @@
             "NextDialogue": "One ale then, tap if you could"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "Sounds Rough",
@@ -24,14 +25,15 @@
         "Replies": [
           {
             "Text": "You have friends in this town?",
-            "NextDialogue": "You have friends in this town?:"
+            "NextDialogue": "You have friends in this town?"
           },
           {
             "Text": "Another drink perhaps?",
             "NextDialogue": "Another drink perhaps?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "One ale then, tap if you could",
@@ -47,21 +49,24 @@
             "NextDialogue": "Another drink perhaps?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "You have friends in this town?",
         "DialogueID": 3,
         "Text": "Do I have friends? I’d like to think so. I have regulars at the least. They keep me company and I them. Though truthfully, me and the people around here, we’re more like family than whatever else. I guess you could say ‘on the house’ does happen here sometimes, just not nearly as much as I’d like it.",
         "Replies": [],
-        "NextDialogue": "Enough about me"
+        "NextDialogue": "Enough about me",
+        "Swayed": false
       },
       {
         "DialogueName": "Another drink perhaps?",
         "DialogueID": 4,
         "Text": "Ha, I didn’t expect such a tolerance out of you but I have to decline. I'm enjoying this conversation far more than I’d expected and I’d hate for it to melt away into our mugs. You strike me as a good fellow, one who’d join a tired lady for a chat in a miserable old bar anyway. Indulge me a little longer.",
         "Replies": [],
-        "NextDialogue": "Enough about me"
+        "NextDialogue": "Enough about me",
+        "Swayed": false
       },
       {
         "DialogueName": "Enough about me",
@@ -77,21 +82,24 @@
             "NextDialogue": "Off to find more friends I suppose. If not for me, could I take an ale to whoever I might find on the road?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "I’ve drunk a bit much. I think I’ll find a nice tree to sit under and spin off to sleep",
         "DialogueID": 6,
         "Text": "Fair enough. You’ve done enough talking in here, I suppose you’ve gone and ran yourself out of words for now. A rest should do you good, just if you want to break bread or chat over liquor again, here is as good a place as any. And take care not to trip on the way out won’t you?",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "Off to find more friends I suppose. If not for me, could I take an ale to whoever I might find on the road?",
         "DialogueID": 7,
         "Text": "Don’t try to pay me. Reckon I could scrape this one from the records, eh? What’s gotten into you though? First you come in here talking my ear off and now you’re on to do the same to whatever poor sap crosses your path first? Ha, for their own sake I hope they listen. You’re a nice talker you are, and a good time. People’ll realize that, sooner or later. *Swayed the Barkeep*",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": true
       },
     ],
     "Baker": [
@@ -109,7 +117,8 @@
             "NextDialogue": "Are there other bakers or is it just you?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "That’s quite a bit of bread, what’s it all for?",
@@ -125,7 +134,8 @@
             "NextDialogue": "Those pies on the windowsill smell heavenly."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "Are there other bakers or is it just you?",
@@ -141,21 +151,24 @@
             "NextDialogue": "Those pies on the windowsill smell heavenly."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "Any way I can help?",
         "DialogueID": 11,
         "Text": "No dear, but thank you. As hard of work as it is, I’ve been baking a long, long time and I certainly know my way around a loaf of bread. Young’ns like you should be outside, soaking in the sun. Though I appreciate the offer. Help IS scarce at times like these.",
         "Replies": [],
-        "NextDialogue": "Out of salt"
+        "NextDialogue": "Out of salt",
+        "Swayed": false
       },
       {
         "DialogueName": "Those pies on the windowsill smell heavenly.",
         "DialogueID": 12,
         "Text": "Aww well thank you dear, I just whipped those up this morning. They’re apple and rhubarb, my Alfie’s favorite. With his father gone I’ve been trying my best to treat him. Nothing’s a better pick-me-up than a good slice of apple pie. You’re welcome to a slice or two though if you’d like. I’d serve you myself but as you can see my hands are full at the moment.",
         "Replies": [],
-        "NextDialogue": "Out of salt"
+        "NextDialogue": "Out of salt",
+        "Swayed": false
       },
       {
         "DialogueName": "Out of salt",
@@ -171,21 +184,24 @@
             "NextDialogue": "That’s awful, perhaps the count will allow you another day to bake?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "I’ll run to the store for you, the peddler hasn’t closed shop yet.",
         "DialogueID": 14,
         "Text": "Are you sure love? I’d normally never ask. You would be a godsend for me, truly. I’ve yet to cover this batch’s dough in oil and set it to rise. By the time you get back with the salt, I should be ready to fix the next batch with it! 50 loaves is seeming a little more workable. *Swayed the Baker*",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": true
       },
       {
         "DialogueName": "That’s awful, perhaps the count will allow you another day to bake?",
         "DialogueID": 15,
         "Text": "I’m afraid not. Maybe if he was a different man with different temperaments, but this one is steadfast. The cobbler was tasked with providing shoes for all the soldiers as well and when he couldn’t come up with enough by his deadline, the count had him conscripted instead. It seems things have to happen his way or not at all. Sigh, tasteless bread it is then.",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
     ],
     "Priest": [
@@ -203,7 +219,8 @@
             "NextDialogue": "I’m sorry Father, but I’m not a believer."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "I’m not troubled.",
@@ -219,7 +236,8 @@
             "NextDialogue": "Can I confess? As a non-believer."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "I’m sorry Father, but I’m not a believer.",
@@ -235,21 +253,24 @@
             "NextDialogue": "Can I confess? As a non-believer."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "I guess I’ve been wondering what’s wrong with this town.",
         "DialogueID": 19,
         "Text": "Ahh but it is not the town that’s wrong, nor the people living in it. Poison the head of a sheep and the body rots. So it is the same in our village, but there is still time. The poison spreads vein by vein, but it has yet to reach the heart. I ramble, and you must grow tired of me, but I hope you will hear this and know what I speak of.",
         "Replies": [],
-        "NextDialogue": "Prayer"
+        "NextDialogue": "Prayer",
+        "Swayed": false
       },
       {
         "DialogueName": "Can I confess? As a non-believer.",
         "DialogueID": 20,
         "Text": "Aye, you may confess and that is good, but it shall not be for me to hear. A better clergyman than I would hear your misdeeds and pass it to the lord, but I believe that conversation is between you and Him. Not only am I unfit to listen, I am unfit to pardon. The final forgiveness is only within the word of God.",
         "Replies": [],
-        "NextDialogue": "Prayer"
+        "NextDialogue": "Prayer",
+        "Swayed": false
       },
       {
         "DialogueName": "Prayer",
@@ -265,117 +286,417 @@
             "NextDialogue": "May I sing when we reach the hymns?"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "As nice as it sounds I must be going.",
         "DialogueID": 22,
         "Text": "A shame, but an expected one. I’ve grown accustomed to the obstinance of the non-religious, but it doesn’t get easier seeing a friendly face turn away. Just remember child, service proceeds every day without fail. The people need stability, frequency. What I can provide, I make sure to do so.",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
         "DialogueName": "May I sing when we reach the hymns?",
         "DialogueID": 23,
         "Text": "Please do. A choir makes one voice, but is in turn made up of many. Enjoy the sermon as you can, and when the time comes, let your voice march unfettered from the floor to the rafters. *Swayed the Priest*",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": true
       },
     ],
     "Gambler": [
       {
-        "DialogueName": "",
+        "DialogueName": "Gambler Entry",
         "DialogueID": 24,
-        "Text": "",
+        "Text": "You there, yes you with the adequately sized coinpurse! Down for a game of chance? Aww don’t be like that, I’ll make it fair. We could even flip coins if that’s more to your liking. ",
         "Replies": [
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "You like to gamble?",
+            "NextDialogue": "You like to gamble?"
           },
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "I’m busy, why not play with someone else.",
+            "NextDialogue": "I’m busy, why not play with someone else."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "You like to gamble?",
         "DialogueID": 25,
-        "Text": "",
+        "Text": "Don’t you? It’s what keeps things interesting I think. Nothing fun about a game with no way to lose. Especially since losing’s what makes winning so good, eh? Just make sure not to lose too often, that’s where things get sticky.",
         "Replies": [
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "You a friend of the barkeep?",
+            "NextDialogue": "You a friend of the barkeep?"
           },
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "This town seems to mean a lot to you all.",
+            "NextDialogue": "This town seems to mean a lot to you all."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "I’m busy, why not play with someone else.",
         "DialogueID": 26,
-        "Text": "",
+        "Text": "I would, but there’s not much of anybody left to bet with. Even play at the tavern’s all but dried up. No backgammon, no dicing or chess. Guess there’s no winning in a country that’s off to war, eh? We all still bet though, it’s just not on chips and dice.",
         "Replies": [
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "You a friend of the barkeep?",
+            "NextDialogue": "You a friend of the barkeep?"
           },
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "This town seems to mean a lot to you",
+            "NextDialogue": "This town seems to mean a lot to you"
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "You a friend of the barkeep?",
         "DialogueID": 27,
-        "Text": "",
+        "Text": "You could say that. We share stories and liquor, and we laugh about all the ways this town has run its way into the gutter. When the light gets dim, we watch the destitute look for hope at the bottom of the bottle. They find it every night, crumpled like a dying butterfly. One day. One day this town will have wings again.",
         "Replies": [],
-        "NextDialogue": ""
+        "NextDialogue": "Are we playing?",
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "This town seems to mean a lot to you all.",
         "DialogueID": 28,
-        "Text": "",
+        "Text": "I mean lass, it’s where we live. Whether we like it or not, this house of cards needs to stand for us to make our way through the daily. How’d you like it if everything you relied on suddenly folded in, and came fluttering down around you?",
         "Replies": [],
-        "NextDialogue": ""
+        "NextDialogue": "Are we playing?",
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "Are we playing?",
         "DialogueID": 29,
-        "Text": "",
+        "Text": "So are we playing a game? It’s not like the cards are getting cold, but they’re not getting any warmer. You in or not? *The gambler shuffles her deck optimistically*",
         "Replies": [
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "Sorry, I’m not the type to leave things up to luck.",
+            "NextDialogue": "Sorry, I’m not the type to leave things up to luck."
           },
           {
-            "Text": "",
-            "NextDialogue": ""
+            "Text": "Sure, one game couldn’t hurt.",
+            "NextDialogue": "Sure, one game couldn’t hurt."
           }
         ],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "Sorry, I’m not the type to leave things up to luck",
         "DialogueID": 30,
-        "Text": "",
+        "Text": "Of course, of course, I shouldn’t have got my hopes up so high. A game’s a game, and most folk have little time for that which doesn’t benefit them right away. I’ll be here. Come back again, and bring that purse along too.",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": false
       },
       {
-        "DialogueName": "",
+        "DialogueName": "Sure, one game couldn’t hurt.",
         "DialogueID": 31,
-        "Text": "",
+        "Text": " Haha! I’d hoped you’d say something like that! Just by entering the game you’ve already raised the stakes. You can WIN now, isn’t that exhilarating? Sit down, I’ll deal you in. *Swayed the Gambler*",
         "Replies": [],
-        "NextDialogue": null
+        "NextDialogue": null,
+        "Swayed": true
       },
-    ]
+    ], 
+    "Wise Woman": [
+      {
+        "DialogueName": "Wise Woman Entry",
+        "DialogueID": 32,
+        "Text": "Come in, come in. The place is small, but there’s plenty room for two. You have a name, don’t you? You wouldn’t come barging in here without one of those. If you’re wondering what’s on the walls it's just the meditations of an old woman. Tapestries and writings from ages past. So many happenings, buried just below the mud.",
+        "Replies": [
+          {
+            "Text": "Why live out here? Why not in town?",
+            "NextDialogue": "Why live out here? Why not in town?"
+          },
+          {
+            "Text": "Mind if I take a look?",
+            "NextDialogue": "Mind if I take a look?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Why live out here? Why not in town?",
+        "DialogueID": 33,
+        "Text": "Ah, a most popular question asked by folks like you. In short, it’s stuffy in there. Fences erected, then built up into walls. The cobblestones are laid like a road, but they never seem to lead outside. Freedom is a requisite for me, I dare say I would’ve croaked a long time ago if I kept breathing all that recycled air.",
+	      "Replies": [
+          {
+            "Text": "Does word reach you about the count?",
+            "NextDialogue": "Does word reach you about the count?"
+          },
+          {
+            "Text": "You sew?",
+            "NextDialogue": "You sew?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Mind if I take a look?",
+        "DialogueID": 34,
+        "Text": "Sure, this one in particular might have caught your eye. This scroll tells a story of ancient battle, fought in a foreign land nearly six centuries ago. It’s a wonder, to think something as momentous as this has come and gone, unknown to any today, except maybe me and you.",
+        "Replies": [
+          {
+            "Text": "Does word reach you about the count?",
+            "NextDialogue": "Does word reach you about the count?"
+          },
+          {
+            "Text": "You sew?",
+            "NextDialogue": "You sew?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Does word reach you about the count?",
+        "DialogueID": 35,
+        "Text": "The count? I’ve seen his face before. Hoarding wealth and bending law. It’s too much gold for one man to have. Too many people for a sick man to oversee. But I’ve seen him and I’ve seen this, in other places, other kingdoms. It’s the way of the world, for the crooked to hold hostage everything the commonfolk hold dear. Hah, don’t worry. I can say what I wish. The Count’s laws can’t reach me out here. And after all, I’m just a foolish, old hermit aren’t I?",
+        "Replies": [],
+        "NextDialogue": "Where's the urchin?",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "You sew?",
+        "DialogueID": 36,
+        "Text": " Ha, you saw my unfinished clothes on the rack outside then. I do. It’s something my mother taught me when we still lived in town. I remember watching her hands dance through the fabric, over and under, over and under. I keep on with it because it keeps me warm, in the wind and when I’m missing her.",
+        "Replies": [],
+        "NextDialogue": "Where's the urchin?",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Where's the urchin?",
+        "DialogueID": 37,
+        "Text": "Pardon me, but where’s that urchin got to. He’s usually here by now to deliver me some rations. Bread and the like, from the baker. He’s a good kid, and makes sure I never go too hungry, living on the outskirts like I do. Not that I care much, but he’s usually not this late. *The wise woman looks puzzled, but not hurried*",
+        "Replies": [
+          {
+            "Text": " Urchin? Is he that grimy one running to and from the shops?",
+            "NextDialogue": " Urchin? Is he that grimy one running to and from the shops?"
+          },
+          {
+            "Text": "I met him back in town, figured since I was headed here anyway I might as well take the bread up too.",
+            "NextDialogue": "I met him back in town, figured since I was headed here anyway I might as well take the bread up too."
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Urchin? Is he that grimy one running to and from the shops?",
+        "DialogueID": 38,
+        "Text": "Aye, if there’s a grimy one then that one he most definitely is. But don’t look too down on him, he may be without parents, but he surely makes do. None of us have the time nor space to take him in, but we all do what we can to keep him afloat. In turn he helps us where we need it, like me and my meals.",
+        "Replies": [],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "I met him back in town, figured since I was headed here anyway I might as well take the bread up too.",
+        "DialogueID": 39,
+        "Text": " A prepared one you are! Thank you! I ought to tell him not to get too comfortable with you doing his work though, as you may have better things to do than carry bread and spice to a little old lady. But then you must stay for a little longer at least. Break this bread with me. I’ll take down one more tapestry so we can lose ourselves in another story. *Swayed the wise woman*",
+        "Replies": [],
+        "NextDialogue": null,
+        "Swayed": true
+      },
+    ],
+    "Urchin": [
+      {
+        "DialogueName": "Urchin Entry",
+        "DialogueID": 40,
+        "Text": "Lady can you spare some change? I don’t ask much, just some pennies if you have them. Or if you won’t, could you talk to me a little bit? I know everyone in town, but it still gets lonely, being on my own that is.",
+        "Replies": [
+          {
+            "Text": "Shouldn’t you be in classes?",
+            "NextDialogue": "Shouldn’t you be in classes?"
+          },
+          {
+            "Text": "I should have a few around here somewhere.",
+            "NextDialogue": "I should have a few around here somewhere."
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Shouldn’t you be in classes?",
+        "DialogueID": 41,
+        "Text": "I don’t attend classes mistress, those cost money, and not an amount someone like me could come up with. Usually I’m busier but there’s been nothing to do lately. No crates to carry to the peddler, scant customers to deliver bread to from the baker. The farmers eat their own crops and the market is an empty street, asleep without its stalls or staff. Just rosaries and candles I take to the church on Sundays.",
+	      "Replies": [
+          {
+            "Text": "While I’m here, tell me something about the townsfolk.",
+            "NextDialogue": "While I’m here, tell me something about the townsfolk."
+          },
+          {
+            "Text": "Are you sure you shouldn’t find a place to stay?",
+            "NextDialogue": "Are you sure you shouldn’t find a place to stay?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "I should have a few around here somewhere.",
+        "DialogueID": 42,
+        "Text": "Great, great. I’d hoped you had a few laying around, lest you turned out to be someone like me hee hee. Give 'em here. I promise I’ll keep ‘em for something good.",
+        "Replies": [
+          {
+            "Text": "While I’m here, tell me something about the townsfolk.",
+            "NextDialogue": "While I’m here, tell me something about the townsfolk."
+          },
+          {
+            "Text": "Are you sure you shouldn’t find a place to stay?",
+            "NextDialogue": "Are you sure you shouldn’t find a place to stay?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "While I’m here, tell me something about the townsfolk.",
+        "DialogueID": 43,
+        "Text": "The people? They’re good as ever, but tired to hell. I think waking daily under the count’s rule makes it hard to stay cheery, but I don’t worry too much. He can spread us out, but words move faster than soldiers. Try as he might, he can’t cut us off.",
+        "Replies": [],
+        "NextDialogue": "I like stories, miss.",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Are you sure you shouldn’t find a place to stay?",
+        "DialogueID": 44,
+        "Text": "Oh don’t worry too much on my behalf miss. I may not have a mother or father, but I have role models all the same. And besides, sleeping outside isn’t all that bad. After all, I get the soft grass as my bed and the bright, starlit sky as my bedlight.",
+        "Replies": [],
+        "NextDialogue": "I like stories, miss.",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "I like stories, miss.",
+        "DialogueID": 45,
+        "Text": "Did I tell you? I like stories, miss. I like how they start happy and end happy, even if there’s some trouble in the middle. They’re clean like that, and I can carry them with me so I can take them out for friends to read. There’s nothing better than hearing a story you love, read by your favorite someone. *The urchin looks at you eagerly, hoping you’ll add something*",
+        "Replies": [
+          {
+            "Text": "Do all stories really end like that?",
+            "NextDialogue": "Do all stories really end like that?"
+          },
+          {
+            "Text": "I have a story you can tell. Spread word to the townsfolk; we’re going to take down the count.",
+            "NextDialogue": "I have a story you can tell. Spread word to the townsfolk; we’re going to take down the count."
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": true
+      }
+    ],
+    "Gossip": [
+      {
+        "DialogueName": "Gossip Entry",
+        "DialogueID": 46,
+        "Text": "Did you hear? The count spreads a salve on his bottom every night! At least that’s what they’re saying in the barracks. Guess until Monday there’s not much to do in there besides spreading heresy. It’s a shame though, normally at this time I’d be chatting to Jessa, but she’s at the market now, pawning her mother’s necklace. Or maybe John, but he couldn’t be here, too busy hauling siege equipment to the village gate. Ah well, more time to talk to you I suppose!",
+        "Replies": [
+          {
+            "Text": "Shouldn’t something like that be secret??",
+            "NextDialogue": "Shouldn’t something like that be secret?"
+          },
+          {
+            "Text": "Her mother’s necklace? That’s never fun.",
+            "NextDialogue": "Her mother’s necklace? That’s never fun."
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Shouldn’t something like that be secret?",
+        "DialogueID": 47,
+        "Text": "Of course it should! That’s why it’s so fun to go digging things like this up. The count thinks he’s so high and mighty up in his castle, but if this got out? Maybe the siege’d be a day or two delayed haha!",
+	      "Replies": [
+          {
+            "Text": "By the way, what do you do? For a living I mean.",
+            "NextDialogue": "By the way, what do you do? For a living I mean."
+          },
+          {
+            "Text": "You know anything else about the count?",
+            "NextDialogue": "You know anything else about the count?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Her mother’s necklace? That’s never fun.",
+        "DialogueID": 48,
+        "Text": "No, no. That it is not, and in cases such as these, I know she’d rather not sell it in the first place, but alas that’s what we’ve come to. An heirloom, and jewelry at that, it shouldn’t be gathering dust on some peddlers' shelf. She didn’t seem sad about it though, more resolute. What do you know, I guess she loves her kids more than that string of gems and metal",
+        "Replies": [
+          {
+            "Text": "While I’m here, tell me something about the townsfolk.",
+            "NextDialogue": "While I’m here, tell me something about the townsfolk."
+          },
+          {
+            "Text": "Are you sure you shouldn’t find a place to stay?",
+            "NextDialogue": "Are you sure you shouldn’t find a place to stay?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "By the way, what do you do? For a living I mean.",
+        "DialogueID": 49,
+        "Text": "Well if you mean a job, I don’t have one in the natural sense. I tend the farmers cattle and horses on occasion, help the baker when I can. Sometimes I’ll run to the market for the cobbler. Whatever treats me to another conversation I suppose. I do lots of things and I do nothing. I’ve talked myself up to a social foundation with most everyone, so the rest comes easy. I’ll say I’ve cut a delightful little life out for myself, haven’t I?",
+        "Replies": [],
+        "NextDialogue": "Do you have gossip?",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "You know anything else about the count?",
+        "DialogueID": 50,
+        "Text": "Lot’s of things. I know he’s wicked, and that it runs deep enough for the malice to reach even his bones. I hear he lures in serfs with the promise of land and short hours, only to have them work day in and day out. If they get thirsty? If the sun beats down too hot on their backs? Tough luck. The only real shade is in the castle courtyard, forbidden only to him and his most esteemed advisors. Serfs are relegated to shacks outside the gate, if they get room and board at all.",
+        "Replies": [],
+        "NextDialogue": "Do you have gossip?",
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Do you have gossip?",
+        "DialogueID": 51,
+        "Text": "I was going to swing by Abram’s now. He had something to tell me about the Bouchard’s. Sounds like their kids are in that rebellious phase, leaving without saying nothing and coming back far after curfew. It makes me happy I never settled down to be honest! Did you have something to let me know before I’m off? *The gossip stares at you, hungry for whatever you might reveal*",
+        "Replies": [
+          {
+            "Text": "Nothing I want getting out, though let’s keep in touch.",
+            "NextDialogue": "Nothing I want getting out, though let’s keep in touch."
+          },
+          {
+            "Text": "Did you know the Gambler rolls with her left hand if she’s going to cheat?",
+            "NextDialogue": "Did you know the Gambler rolls with her left hand if she’s going to cheat?"
+          }
+        ],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Nothing I want getting out, though let’s keep in touch.",
+        "DialogueID": 52,
+        "Text": "Aww, well maybe next time. If I learn anything worthwhile at Abram’s I’ll have to prattle about it with you later. Maybe over drinks this time?",
+        "Replies": [],
+        "NextDialogue": null,
+        "Swayed": false
+      },
+      {
+        "DialogueName": "Did you know the Gambler rolls with her left hand if she’s going to cheat?",
+        "DialogueID": 53,
+        "Text": "I.. did not! That dirty skank! I knew something was up when I won thrice in a row and then lost the next six games.. You pay attention more than you let on, huh? I’ll have to keep my eye on you lass. Can’t have all MY secrets getting out, now can I? *Swayed the gossip*",
+        "Replies": [],
+        "NextDialogue": null,
+        "Swayed": true
+      },
+    ],
   }
 }
-

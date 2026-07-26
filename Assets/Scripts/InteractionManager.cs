@@ -22,6 +22,7 @@ public class InteractionManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI characterDialogueField;
     [SerializeField] private TextMeshProUGUI playerIndicatorField;
+    [SerializeField] private TextMeshProUGUI swayedIndicatorField;
     [SerializeField] private GameObject playerResponse_1;
     [SerializeField] private GameObject playerResponse_2;
 
@@ -46,16 +47,23 @@ public class InteractionManager : MonoBehaviour
     
     private void OnEnable() => InputActions.FindActionMap("Player").Enable();
     private void OnDisable() => InputActions.FindActionMap("Player").Disable();
-    private void Awake() => attackAction = InputActions.FindActionMap("Player").FindAction("Attack");
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Awake()
+    {
+        attackAction = InputActions.FindActionMap("Player").FindAction("Attack");
+
+        data = ParseYamlFile();
+        
+    }
+
     void Start()
     {
-        data = ParseYamlFile();
         playerResponseField_1 = playerResponse_1.transform.GetChild(0).GetComponent<TextMeshProUGUI>();
         playerResponseField_2 = playerResponse_2.transform.GetChild(0).GetComponent<TextMeshProUGUI>();
         playerResponse_1.SetActive(false);
         playerResponse_2.SetActive(false);
+        swayedIndicatorField.text = "";
         playerIndicatorField.text = "";
 
         if (GameObject.Find("GameManager") == null)
@@ -128,7 +136,13 @@ public class InteractionManager : MonoBehaviour
         }
         else if (currentState == DialogueState.Exited)
         {
-            
+            Debug.Log("Conversation Ended");
+            characterDialogueField.text = "";
+            if (currentDialogue.Swayed)
+            {
+                GameObject.Find("GameManager").GetComponent<GameManager>().SetSwayed(situationCharacter);
+                swayedIndicatorField.text = "Swayed!";
+            }
         }
     }
 
@@ -152,8 +166,20 @@ public class InteractionManager : MonoBehaviour
             case CharacterTypes.Baker:
                 return data.Interactions["Baker"];
 
-            case CharacterTypes.Preist:
-                return data.Interactions["Preist"];
+            case CharacterTypes.Priest:
+                return data.Interactions["Priest"];
+
+            case CharacterTypes.Gambler:
+                return data.Interactions["Gambler"];
+
+            case CharacterTypes.Gossip:
+                return data.Interactions["Gossip"];
+
+            case CharacterTypes.Urchin:
+                return data.Interactions["Urchin"];
+
+            case CharacterTypes.WiseWoman:
+                return data.Interactions["WiseWoman"];
 
             default:
                 Debug.LogError("Character not yet added or does not exist.");
